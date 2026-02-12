@@ -1,0 +1,9 @@
+{
+  "name": "Calculadora de Padaria",
+  "short_name": "Padaria",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#fffaf3",
+  "theme_color": "#c68642",
+  "icons": []
+}
